@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://getawaygang.evolution-s.com/sitemap.xml
