@@ -93,7 +93,6 @@ p{margin:0}ul,ol{margin:0;padding:0;list-style:none}a{color:inherit}
 .legal h2{font-size:1.5rem;margin:40px 0 12px}.legal h3{font-size:1.18rem;margin:26px 0 8px;color:var(--oro)}
 .legal main p{margin:0 0 14px}.legal main ul{list-style:disc;padding-left:1.25em;margin-bottom:14px}.legal main ul ul{margin:6px 0 0}.legal main li{margin-bottom:7px}
 .legal main a{color:#9cc6ff;overflow-wrap:anywhere}
-mark{background:#4a3500;color:#ffdc85;border-radius:6px;padding:1px 8px;font-weight:600;white-space:nowrap}
 .legal main .volver{display:inline-block;margin:22px 10px 0 0;padding:11px 22px;border-radius:12px;background:var(--rojo);border:3px solid var(--oro);color:#fff;font-weight:600;text-decoration:none}
 
 @media(min-width:620px){.fichas{grid-template-columns:repeat(6,1fr)}.fichas li{grid-column:span 2}.fichas li:nth-child(4){grid-column:2/4}.fichas li:last-child{grid-column:4/6;width:auto;margin:0}}
